@@ -1,7 +1,7 @@
 // 由 build-site-data.js 自動產生,請勿手動編輯
-// 產生時間: 2026-11-30T00:57:58.374Z
+// 產生時間: 2026-12-07T00:47:44.702Z
 const SITE_DATA = {
-  "generatedAt": "2026-11-30T00:57:58.374Z",
+  "generatedAt": "2026-12-07T00:47:44.702Z",
   "stations": [
     {
       "code": "A1",
